@@ -1,0 +1,5 @@
+# Geliştirme ve test araçları (uygulama paketine girmez)
+-r desktop/requirements.txt
+openpyxl==3.1.5
+black==25.1.0
+ruff

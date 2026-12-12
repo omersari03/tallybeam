@@ -1,0 +1,20 @@
+﻿TallyBeam 2.3.0-preview
+Windows 10/11 64 bit - 12 Aralık 2026
+
+1. Açık programdaki değişikliklerinizi kaydedip programı kapatın.
+2. TallyBeam_Setup_2.3.0.exe dosyasını çalıştırın. İnternet gerekmez; en az
+   1,6 GB boş alan gerekir.
+3. Masaüstündeki TallyBeam simgesinden açın.
+4. Genel bakış > Üç katlı DXF örneğini aç ile deneyin.
+5. Ayrıntılı kılavuz: Yardım > Kullanım kılavuzunu aç (F1).
+
+Eski adıyla (MASK OF DESIGN METRAJ) kurulmuş sürüm yerinde güncellenir.
+Projeleriniz, fiyat kütüphaneniz ve .metraj dosyalarınız olduğu gibi kalır.
+
+EXE dijital olarak imzalı değildir; Windows SmartScreen uyarısı görülebilir.
+Sonuçlar adaydır: ölçek, sınır, açıklık ve fiyatları siz onaylarsınız.
+
+Veri ve günlükler : %LOCALAPPDATA%\TallyBeam
+Uygulama          : %LOCALAPPDATA%\Programs\TallyBeam
+(Eski adla kurulmuş sürümlerde: OmerMetrajData ve Programs\OmerMetraj)
+Kaldırma          : Windows Yüklü uygulamalar ekranı veya Uninstall.exe

@@ -1,0 +1,28 @@
+﻿kind;name;floor;system;source;area;perimeter;depth;thickness;height;length;width;beam_depth;slab_thickness;openings;diameter;count;mass_per_m;density;slope;faces;rise;tread;steps;landing_volume;deduction;vertical;form_deduction;runs;quantity;repeat
+excavation;Temel kazısı;Temel;Betonarme;Temsili yazılım örneği;120;;1.5;;;;;;;;;;;;;;;;;;;;;;;
+lean;Grobeton;Temel;Betonarme;Temsili yazılım örneği;120;;;0.1;;;;;;;;;;;;;;;;;;;;;;
+foundation;Radye temel;Temel;Betonarme;Temsili yazılım örneği;120;44;;0.5;;;;;;;;;;;;;;;;;;;;;;
+waterproof;Temel yalıtımı;Temel;Betonarme;Temsili yazılım örneği;150;;;;;;;;;;;;;;;;;;;;;;;;;
+fill;Sıkışmış dolgu;Temel;Betonarme;Temsili yazılım örneği;35;;;0.4;;;;;;;;;;;;;;;;;;;;;;
+column;12 adet kolon;Zemin;Betonarme;Temsili yazılım örneği;0.12;1.4;;;2.85;;;;;;;;;;;;;;;;;;;;;12
+beam;Kirişler;Zemin;Betonarme;Temsili yazılım örneği;;;;;;50;0.3;0.6;0.15;;;;;;;;;;;;;;;;;
+slab;Zemin üstü döşeme;Zemin;Betonarme;Temsili yazılım örneği;115;;;0.15;;;;;;;;;;;;;;;;;;;15;;;
+rebar;P01 temel donatısı;Temel;Betonarme;Temsili yazılım örneği;;;;;;6;;;;;16;120;;;;;;;;;;;;;;
+shear;Perde;Zemin;Betonarme;Temsili yazılım örneği;;;;0.2;2.85;8;;;;2;;;;;;;;;;;;;;;;
+stairs;Düz kollu merdiven;Zemin;Betonarme;Temsili yazılım örneği;;;;0.15;;;1.2;;;;;;;;;;0.17;0.3;16;0.36;;;;;;
+steel;Ana çelik profiller;1. Kat;Çelik konstrüksiyon;Temsili yazılım örneği;;;;;;90;;;;;;;20;;;;;;;;;;;;;
+plate;Bağlantı levhaları;1. Kat;Çelik konstrüksiyon;Temsili yazılım örneği;1.5;;;0.01;;;;;;;;;;7850;;;;;;;;;;;;
+bolts;Bağlantı takımları;1. Kat;Çelik konstrüksiyon;Temsili yazılım örneği;;;;;;;;;;;;120;;;;;;;;;;;;;;
+light_steel;Panel profilleri;2. Kat;Hafif çelik;Temsili yazılım örneği;;;;;;240;;;;;;;2.7;;;;;;;;;;;;;
+drywall;Panel kaplama;2. Kat;Hafif çelik;Temsili yazılım örneği;100;;;;;;;;;;;;;;;2;;;;;;;;;;
+masonry;Gazbeton duvar;Zemin;Betonarme;Temsili yazılım örneği;;;;0.15;2.8;35;;;;12;;;;;;;;;;;;;;;;
+plaster;İç sıva;Zemin;Betonarme;Temsili yazılım örneği;86;;;;;;;;;;;;;;;2;;;;;;;;;;
+screed;Şap;Zemin;Betonarme;Temsili yazılım örneği;105;;;0.05;;;;;;;;;;;;;;;;;;;;;;
+insulation;Zemin yalıtımı;Zemin;Betonarme;Temsili yazılım örneği;105;;;;;;;;;;;;;;;;;;;;;;;;;
+joinery;Dış doğrama;Zemin;Betonarme;Temsili yazılım örneği;18;;;;;;;;;;;;;;;;;;;;;;;;;
+roof;Çatı kaplaması;Çatı;Betonarme;Temsili yazılım örneği;140;;;;;;;;;;;;;;30;;;;;;;;;;;
+gutter;Oluk ve inişler;Çatı;Betonarme;Temsili yazılım örneği;;;;;;48;;;;;;;;;;;;;;;;;;;;
+facade;Cephe katmanları;Cephe;Betonarme;Temsili yazılım örneği;210;;;;;;;;;;;;;;;;;;;;;;;;;
+cable;Elektrik güzergâhı;Zemin;Betonarme;Temsili yazılım örneği;;;;;;80;;;;;;;;;;;;;;;;15;;3;;
+pipe;Mekanik hat;Zemin;Betonarme;Temsili yazılım örneği;;;;;;50;;;;;;;;;;;;;;;;12;;;;
+fixture;Tesisat cihazları;Zemin;Betonarme;Temsili yazılım örneği;;;;;;;;;;;;20;;;;;;;;;;;;;;

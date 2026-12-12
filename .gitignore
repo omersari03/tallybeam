@@ -1,0 +1,21 @@
+# Derlenmiş kurucu ve dağıtım paketleri (her biri ~150 MB; kaynaktan yeniden üretilir)
+*.exe
+*.zip
+outputs/
+**/installer-build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+
+# Çalışma kopyaları ve yedekler
+*.bak
+*.tmp
+
+# Doğrulama sırasında oluşan uygulama profilleri / önbellekler
+verification/**/packaged-profile/
+verification/**/preview-profile/
+verification/**/ocr_qa/profile/

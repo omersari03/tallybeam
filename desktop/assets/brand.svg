@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="TallyBeam">
+<rect x="4" y="4" width="248" height="248" rx="58" fill="#26222B"/>
+<line x1="83.0" y1="60.0" x2="83.0" y2="196.0" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+<line x1="113.0" y1="60.0" x2="113.0" y2="196.0" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+<line x1="143.0" y1="60.0" x2="143.0" y2="196.0" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+<line x1="173.0" y1="60.0" x2="173.0" y2="196.0" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+<line x1="33.0" y1="176.0" x2="223.0" y2="80.0" stroke="#26222B" stroke-width="34" stroke-linecap="round"/>
+<line x1="21.3" y1="152.8" x2="44.7" y2="199.2" stroke="#26222B" stroke-width="34" stroke-linecap="round"/>
+<line x1="211.3" y1="56.8" x2="234.7" y2="103.2" stroke="#26222B" stroke-width="34" stroke-linecap="round"/>
+<line x1="33.0" y1="176.0" x2="223.0" y2="80.0" stroke="#E8434C" stroke-width="18" stroke-linecap="round"/>
+<line x1="21.3" y1="152.8" x2="44.7" y2="199.2" stroke="#E8434C" stroke-width="18" stroke-linecap="round"/>
+<line x1="211.3" y1="56.8" x2="234.7" y2="103.2" stroke="#E8434C" stroke-width="18" stroke-linecap="round"/>
+</svg>

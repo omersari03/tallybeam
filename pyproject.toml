@@ -1,0 +1,16 @@
+# Geliştirme araçları yapılandırması. Uygulama bağımlılıkları: desktop/requirements.txt
+[tool.black]
+line-length = 120
+target-version = ["py312"]
+extend-exclude = "verification/v22/test-deps"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["verification/v22/test-deps"]
+
+[tool.ruff.lint]
+# Hata yakalayan kurallar: tanımsız ad, kullanılmayan değişken/içe aktarma, sözdizimi.
+select = ["F", "E9", "B006", "B008"]
+# Modüller bilinçli olarak `from domain import *` kullanıyor (ortak geometri/veri API'si).
+ignore = ["F403", "F405"]

@@ -1,0 +1,3 @@
+﻿kind;name;floor;system;length;mass_per_m;rate_code;source
+steel;ÖRNEK ana kiriş;1. Kat;Çelik konstrüksiyon;12;20;ORNEK_PROFIL;"Örnek kg/m; gerçek üretici cetvelini kullanın"
+light_steel;ÖRNEK panel profili;2. Kat;Hafif çelik;120;2.7;ORNEK_HAFIF_PROFIL;Örnek değer
